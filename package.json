@@ -30,15 +30,24 @@
         "tsdown": "^0.23.7",
         "tsx": "^4.23.15",
         "typedoc": "^0.28.20",
+        "typeref": "^0.2.0",
         "typescript": ">=4.8.4 <6.1.0",
-        "typescript-eslint": "^8.74.0"
+        "typescript-eslint": "^8.76.0"
     },
     "engines": {
         "node": "22 || >=24.0.0"
     },
     "exports": {
-        "import": "./dist/lib/index.mjs",
-        "require": "./dist/lib/index.cjs"
+        ".": {
+            "import": {
+                "types": "./dist/lib/index.d.mts",
+                "default": "./dist/lib/index.mjs"
+            },
+            "require": {
+                "types": "./dist/lib/index.d.cts",
+                "default": "./dist/lib/index.cjs"
+            }
+        }
     },
     "files": [
         "/dist"
@@ -62,5 +71,8 @@
         "test": "mocha"
     },
     "type": "module",
+    "typeref": {
+        "out": "./docs/reference"
+    },
     "version": "0.0.0-dev.0"
 }
