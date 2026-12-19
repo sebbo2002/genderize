@@ -5,9 +5,9 @@
     "passes": 11,
     "pending": 0,
     "failures": 0,
-    "start": "2025-11-12T19:23:56.856Z",
-    "end": "2025-11-12T19:23:57.275Z",
-    "duration": 419,
+    "start": "2026-12-19T21:54:02.860Z",
+    "end": "2026-12-19T21:54:03.092Z",
+    "duration": 232,
     "testsRegistered": 11,
     "passPercent": 100,
     "pendingPercent": 0,
@@ -18,7 +18,7 @@
   },
   "results": [
     {
-      "uuid": "b5a9c575-8080-4f21-9edd-a47052d4eeb2",
+      "uuid": "89f187fb-69a6-4f5a-a916-af827ded119d",
       "title": "",
       "fullFile": "/home/runner/work/genderize/genderize/test/lib/index.ts",
       "file": "/test/lib/index.ts",
@@ -27,7 +27,7 @@
       "tests": [],
       "suites": [
         {
-          "uuid": "e20b3a00-0c3c-45d3-8939-4f4a8356ae6b",
+          "uuid": "19770940-c63a-4e50-bec1-f3307a3a7337",
           "title": "Genderize",
           "fullFile": "/home/runner/work/genderize/genderize/test/lib/index.ts",
           "file": "/test/lib/index.ts",
@@ -36,7 +36,7 @@
           "tests": [],
           "suites": [
             {
-              "uuid": "1a404865-d0e5-42ae-8c6b-ca4c0d535190",
+              "uuid": "5ee45a5a-d0f4-4da9-bb8d-ce330fa3b4a4",
               "title": "params()",
               "fullFile": "/home/runner/work/genderize/genderize/test/lib/index.ts",
               "file": "/test/lib/index.ts",
@@ -56,8 +56,8 @@
                   "context": null,
                   "code": "import_assert.default.equal(new import_lib.default().params([\"Max\",\"Lisa\"],\"DE\").toString(),\"name[]=Max&name[]=Lisa&country_id=DE\")",
                   "err": {},
-                  "uuid": "1b2e3912-574e-4223-a99b-f2a81d7c718b",
-                  "parentUUID": "1a404865-d0e5-42ae-8c6b-ca4c0d535190",
+                  "uuid": "47949c50-1520-4342-a551-7526c5ef8abc",
+                  "parentUUID": "5ee45a5a-d0f4-4da9-bb8d-ce330fa3b4a4",
                   "isHook": false,
                   "skipped": false
                 },
@@ -74,8 +74,8 @@
                   "context": null,
                   "code": "import_assert.default.equal(new import_lib.default().params(\"Max\").toString(),\"name=Max\")",
                   "err": {},
-                  "uuid": "62e12bb5-59d8-45d3-af95-2c33b9fbcd00",
-                  "parentUUID": "1a404865-d0e5-42ae-8c6b-ca4c0d535190",
+                  "uuid": "fa45eec1-733a-4440-a90e-b5ea89b8b2eb",
+                  "parentUUID": "5ee45a5a-d0f4-4da9-bb8d-ce330fa3b4a4",
                   "isHook": false,
                   "skipped": false
                 },
@@ -83,7 +83,7 @@
                   "title": "should throw an exception if no name was given",
                   "fullTitle": "Genderize params() should throw an exception if no name was given",
                   "timedOut": false,
-                  "duration": 0,
+                  "duration": 1,
                   "state": "passed",
                   "speed": "fast",
                   "pass": true,
@@ -92,8 +92,8 @@
                   "context": null,
                   "code": "import_assert.default.throws(()=>{new import_lib.default().params([])},/No name given, but at least one is required/)",
                   "err": {},
-                  "uuid": "8c79bcf5-8714-46ee-8b5c-57143446dc0c",
-                  "parentUUID": "1a404865-d0e5-42ae-8c6b-ca4c0d535190",
+                  "uuid": "cb44ec5a-05b0-46f3-b46b-69e0fe0fd5e3",
+                  "parentUUID": "5ee45a5a-d0f4-4da9-bb8d-ce330fa3b4a4",
                   "isHook": false,
                   "skipped": false
                 },
@@ -110,8 +110,8 @@
                   "context": null,
                   "code": "import_assert.default.throws(()=>{new import_lib.default().params([\"James\",\"Robert\",\"John\",\"Michael\",\"David\",\"William\",\"Richard\",\"Thomas\",\"Christopher\",\"Daniel\",\"Paul\"])},/Too many names given: 11 names provided, but 10 is the maximum allowed/)",
                   "err": {},
-                  "uuid": "7d62d1f5-33ac-4438-a7b5-b81fee8ef724",
-                  "parentUUID": "1a404865-d0e5-42ae-8c6b-ca4c0d535190",
+                  "uuid": "1c441c78-3a14-4ea9-93ce-5e2172ca46c1",
+                  "parentUUID": "5ee45a5a-d0f4-4da9-bb8d-ce330fa3b4a4",
                   "isHook": false,
                   "skipped": false
                 },
@@ -128,30 +128,30 @@
                   "context": null,
                   "code": "import_assert.default.equal(new import_lib.default(\"hello-world\").params([\"Max\",\"Lisa\"],\"DE\").toString(),\"name[]=Max&name[]=Lisa&country_id=DE&apikey=hello-world\")",
                   "err": {},
-                  "uuid": "2573482c-fdbf-442f-8f24-fa3bd0efddea",
-                  "parentUUID": "1a404865-d0e5-42ae-8c6b-ca4c0d535190",
+                  "uuid": "197a31c1-c3f9-4d2c-8941-fa2009daf9a3",
+                  "parentUUID": "5ee45a5a-d0f4-4da9-bb8d-ce330fa3b4a4",
                   "isHook": false,
                   "skipped": false
                 }
               ],
               "suites": [],
               "passes": [
-                "1b2e3912-574e-4223-a99b-f2a81d7c718b",
-                "62e12bb5-59d8-45d3-af95-2c33b9fbcd00",
-                "8c79bcf5-8714-46ee-8b5c-57143446dc0c",
-                "7d62d1f5-33ac-4438-a7b5-b81fee8ef724",
-                "2573482c-fdbf-442f-8f24-fa3bd0efddea"
+                "47949c50-1520-4342-a551-7526c5ef8abc",
+                "fa45eec1-733a-4440-a90e-b5ea89b8b2eb",
+                "cb44ec5a-05b0-46f3-b46b-69e0fe0fd5e3",
+                "1c441c78-3a14-4ea9-93ce-5e2172ca46c1",
+                "197a31c1-c3f9-4d2c-8941-fa2009daf9a3"
               ],
               "failures": [],
               "pending": [],
               "skipped": [],
-              "duration": 0,
+              "duration": 1,
               "root": false,
               "rootEmpty": false,
               "_timeout": 2000
             },
             {
-              "uuid": "3ee43e4c-4b07-4cf0-87ad-f4488838644c",
+              "uuid": "ca982cea-d39d-41e4-b94e-4ce8655c7606",
               "title": "limit()",
               "fullFile": "/home/runner/work/genderize/genderize/test/lib/index.ts",
               "file": "/test/lib/index.ts",
@@ -162,7 +162,7 @@
                   "title": "should return null if no request was sent before",
                   "fullTitle": "Genderize limit() should return null if no request was sent before",
                   "timedOut": false,
-                  "duration": 0,
+                  "duration": 1,
                   "state": "passed",
                   "speed": "fast",
                   "pass": true,
@@ -171,26 +171,26 @@
                   "context": null,
                   "code": "import_assert.default.strictEqual(new import_lib.default().limit,null)",
                   "err": {},
-                  "uuid": "da961609-3292-4b6c-8822-af5fef68eabe",
-                  "parentUUID": "3ee43e4c-4b07-4cf0-87ad-f4488838644c",
+                  "uuid": "d4539425-59d6-493b-b548-cd64eac091b0",
+                  "parentUUID": "ca982cea-d39d-41e4-b94e-4ce8655c7606",
                   "isHook": false,
                   "skipped": false
                 }
               ],
               "suites": [],
               "passes": [
-                "da961609-3292-4b6c-8822-af5fef68eabe"
+                "d4539425-59d6-493b-b548-cd64eac091b0"
               ],
               "failures": [],
               "pending": [],
               "skipped": [],
-              "duration": 0,
+              "duration": 1,
               "root": false,
               "rootEmpty": false,
               "_timeout": 2000
             },
             {
-              "uuid": "d7133a31-f2bf-4b8e-9eab-e3a9f162c33e",
+              "uuid": "860ac527-3444-48de-b401-6cd8b9640117",
               "title": "getIntHeader()",
               "fullFile": "/home/runner/work/genderize/genderize/test/lib/index.ts",
               "file": "/test/lib/index.ts",
@@ -210,8 +210,8 @@
                   "context": null,
                   "code": "import_assert.default.strictEqual(import_lib.default.getIntHeader(\"123\"),123)",
                   "err": {},
-                  "uuid": "dc3eac5d-3bf6-46df-a211-94e595120489",
-                  "parentUUID": "d7133a31-f2bf-4b8e-9eab-e3a9f162c33e",
+                  "uuid": "383c3c5f-d56a-4413-b583-391dcafb19a8",
+                  "parentUUID": "860ac527-3444-48de-b401-6cd8b9640117",
                   "isHook": false,
                   "skipped": false
                 },
@@ -228,8 +228,8 @@
                   "context": null,
                   "code": "import_assert.default.strictEqual(import_lib.default.getIntHeader([\"123\",\"456\"]),123)",
                   "err": {},
-                  "uuid": "8c67369d-5e68-4dc5-8a27-309ac900cdf4",
-                  "parentUUID": "d7133a31-f2bf-4b8e-9eab-e3a9f162c33e",
+                  "uuid": "1dd57680-9f42-4aff-8aad-58d267510c3a",
+                  "parentUUID": "860ac527-3444-48de-b401-6cd8b9640117",
                   "isHook": false,
                   "skipped": false
                 },
@@ -246,17 +246,17 @@
                   "context": null,
                   "code": "import_assert.default.strictEqual(import_lib.default.getIntHeader(void 0),void 0)",
                   "err": {},
-                  "uuid": "8c679079-5ef9-457c-b1e3-0371d22830ae",
-                  "parentUUID": "d7133a31-f2bf-4b8e-9eab-e3a9f162c33e",
+                  "uuid": "ca63fd50-f197-4a4e-b1f7-3788a8d591dc",
+                  "parentUUID": "860ac527-3444-48de-b401-6cd8b9640117",
                   "isHook": false,
                   "skipped": false
                 }
               ],
               "suites": [],
               "passes": [
-                "dc3eac5d-3bf6-46df-a211-94e595120489",
-                "8c67369d-5e68-4dc5-8a27-309ac900cdf4",
-                "8c679079-5ef9-457c-b1e3-0371d22830ae"
+                "383c3c5f-d56a-4413-b583-391dcafb19a8",
+                "1dd57680-9f42-4aff-8aad-58d267510c3a",
+                "ca63fd50-f197-4a4e-b1f7-3788a8d591dc"
               ],
               "failures": [],
               "pending": [],
@@ -267,7 +267,7 @@
               "_timeout": 2000
             },
             {
-              "uuid": "053a2399-8bb8-468e-96a6-3b0a467238ea",
+              "uuid": "1d66e057-100c-4326-83f5-1a44fd2fd934",
               "title": "detect()",
               "fullFile": "/home/runner/work/genderize/genderize/test/lib/index.ts",
               "file": "/test/lib/index.ts",
@@ -278,7 +278,7 @@
                   "title": "should work with single names",
                   "fullTitle": "Genderize detect() should work with single names",
                   "timedOut": false,
-                  "duration": 357,
+                  "duration": 210,
                   "state": "passed",
                   "speed": "slow",
                   "pass": true,
@@ -287,8 +287,8 @@
                   "context": null,
                   "code": "const g=new import_lib.default;const result=await g.predict(\"Max\");import_assert.default.equal(result.name,\"Max\");import_assert.default.equal(result.gender,\"male\");import_assert.default.equal(result.gender,import_lib.GenderizeGender.MALE);import_assert.default.ok(result.probability>.9,\"probability > 0.9\");import_assert.default.ok(result.count>1e4,\"count > 10000\");import_assert.default.ok(g.limit,\"limit is set\");import_assert.default.ok(g.limit.limit>0,\"limit > 0\");import_assert.default.ok(g.limit.remaining>0,\"remaining > 0\");import_assert.default.ok(g.limit.reset instanceof Date,\"reset is a Date\")",
                   "err": {},
-                  "uuid": "9257042e-c832-4352-af95-41a81b6919af",
-                  "parentUUID": "053a2399-8bb8-468e-96a6-3b0a467238ea",
+                  "uuid": "1db632a3-5af2-47d4-8619-cecd7eb56651",
+                  "parentUUID": "1d66e057-100c-4326-83f5-1a44fd2fd934",
                   "isHook": false,
                   "skipped": false
                 },
@@ -296,30 +296,30 @@
                   "title": "should work with multiple names",
                   "fullTitle": "Genderize detect() should work with multiple names",
                   "timedOut": false,
-                  "duration": 49,
+                  "duration": 13,
                   "state": "passed",
-                  "speed": "medium",
+                  "speed": "fast",
                   "pass": true,
                   "fail": false,
                   "pending": false,
                   "context": null,
                   "code": "const g=new import_lib.default;const result=await g.predict([\"Moritz\",\"Lisa\"]);import_assert.default.equal(result.length,2);import_assert.default.equal(result[0].name,\"Moritz\");import_assert.default.equal(result[0].gender,\"male\");import_assert.default.equal(result[0].gender,import_lib.GenderizeGender.MALE);import_assert.default.ok(result[0].probability>.9,\"probability > 0.9\");import_assert.default.ok(result[0].count>1e4,\"count > 10000\");import_assert.default.equal(result[1].name,\"Lisa\");import_assert.default.equal(result[1].gender,\"female\");import_assert.default.equal(result[1].gender,import_lib.GenderizeGender.FEMALE);import_assert.default.ok(result[1].probability>.9,\"probability > 0.9\");import_assert.default.ok(result[1].count>1e4,\"count > 10000\");import_assert.default.ok(g.limit,\"limit is set\");import_assert.default.ok(g.limit.limit>0,\"limit > 0\");import_assert.default.ok(g.limit.remaining>0,\"remaining > 0\");import_assert.default.ok(g.limit.reset instanceof Date,\"reset is a Date\")",
                   "err": {},
-                  "uuid": "3c2e1078-4597-4fd4-88dc-f75a1da9333e",
-                  "parentUUID": "053a2399-8bb8-468e-96a6-3b0a467238ea",
+                  "uuid": "37424be8-b5a3-471c-a68b-9a1d3891fe9e",
+                  "parentUUID": "1d66e057-100c-4326-83f5-1a44fd2fd934",
                   "isHook": false,
                   "skipped": false
                 }
               ],
               "suites": [],
               "passes": [
-                "9257042e-c832-4352-af95-41a81b6919af",
-                "3c2e1078-4597-4fd4-88dc-f75a1da9333e"
+                "1db632a3-5af2-47d4-8619-cecd7eb56651",
+                "37424be8-b5a3-471c-a68b-9a1d3891fe9e"
               ],
               "failures": [],
               "pending": [],
               "skipped": [],
-              "duration": 406,
+              "duration": 223,
               "root": false,
               "rootEmpty": false,
               "_timeout": 10000
@@ -347,7 +347,7 @@
   ],
   "meta": {
     "mocha": {
-      "version": "11.7.4"
+      "version": "12.0.3"
     },
     "mochawesome": {
       "options": {
@@ -359,11 +359,11 @@
         "useInlineDiffs": false,
         "code": true
       },
-      "version": "7.1.4"
+      "version": "8.1.1"
     },
     "marge": {
       "options": null,
-      "version": "6.3.0"
+      "version": "6.3.2"
     }
   }
 }
