@@ -6,39 +6,48 @@
     "description": "genderize is a simple client for genderize.io, a gender prediction API",
     "devDependencies": {
         "@eslint/js": "^10.0.1",
-        "@semantic-release/changelog": "^7.0.0",
-        "@semantic-release/exec": "^7.1.0",
-        "@semantic-release/git": "^11.0.1",
-        "@semantic-release/npm": "^13.2.0",
+        "@semantic-release/changelog": "^8.0.0",
+        "@semantic-release/exec": "^8.0.1",
+        "@semantic-release/git": "^12.0.0",
+        "@semantic-release/npm": "^14.0.1",
         "@types/mocha": "^10.0.10",
-        "@types/node": "^26.6.6",
+        "@types/node": "^26.6.11",
         "c8": "^12.0.0",
-        "eslint": "^10.13.0",
-        "eslint-config-prettier": "^10.1.8",
+        "eslint": "^10.17.0",
+        "eslint-config-prettier": "^10.1.9",
         "eslint-plugin-jsonc": "^3.4.2",
-        "eslint-plugin-perfectionist": "^5.13.0",
+        "eslint-plugin-perfectionist": "^5.14.0",
         "esm": "^3.2.25",
-        "globals": "^17.13.0",
+        "globals": "^17.15.0",
         "husky": "^9.1.7",
         "license-checker": "^25.0.1",
         "mocha": "^12.0.3",
         "mochawesome": "^8.1.1",
-        "prettier": "^3.9.10",
-        "semantic-release": "^25.0.9",
+        "prettier": "^3.10.2",
+        "semantic-release": "^26.0.2",
         "semantic-release-license": "^1.0.3",
         "source-map-support": "^0.5.21",
-        "tsdown": "^0.23.3",
-        "tsx": "^4.23.15",
+        "tsdown": "^0.23.10",
+        "tsx": "^4.23.16",
         "typedoc": "^0.28.20",
-        "typescript": "^6.0.3",
-        "typescript-eslint": "^8.72.1"
+        "typeref": "^0.5.0",
+        "typescript": ">=4.8.4 <6.1.0",
+        "typescript-eslint": "^8.76.0"
     },
     "engines": {
         "node": "22 || >=24.0.0"
     },
     "exports": {
-        "import": "./dist/lib/index.mjs",
-        "require": "./dist/lib/index.cjs"
+        ".": {
+            "import": {
+                "types": "./dist/lib/index.d.mts",
+                "default": "./dist/lib/index.mjs"
+            },
+            "require": {
+                "types": "./dist/lib/index.d.cts",
+                "default": "./dist/lib/index.cjs"
+            }
+        }
     },
     "files": [
         "/dist"
@@ -62,5 +71,8 @@
         "test": "mocha"
     },
     "type": "module",
+    "typeref": {
+        "out": "./docs/reference"
+    },
     "version": "0.0.0-dev.0"
 }
